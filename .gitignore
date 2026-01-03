@@ -1,0 +1,16 @@
+# Build files
+obj/
+bin/*.app
+bin/paintingApp
+*.o
+*.d
+
+# OS X files
+.DS_Store
+
+# Large OF folders (exceed GitHub file limits)
+of_v0.12.1_osx_release/libs/
+of_v0.12.1_osx_release/examples/
+of_v0.12.1_osx_release/projectGenerator/
+of_v0.12.1_osx_release/addons/ofxOpenCv/
+
